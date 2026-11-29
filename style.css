@@ -77,6 +77,15 @@ h2 { font-size: clamp(2.1rem, 5vw, 3.2rem); }
 footer { margin-top: 64px; border-top: 3px solid var(--volt); padding: 24px 0 32px; color: var(--muted); font-size: .92rem; }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 22px; justify-content: space-between; align-items: center; }
 footer img { width: 34px; }
+/* Rechtstexte (datenschutz.html) */
+.legal-title { font-size: clamp(2.1rem, 6vw, 3.6rem); hyphens: manual; }
+.legal { padding: 30px; display: grid; gap: 14px; align-content: start; }
+.legal h2 { font-size: clamp(1.35rem, 3vw, 1.7rem); margin-top: 16px; }
+.legal p, .legal ul { max-width: 72ch; overflow-wrap: anywhere; }
+.legal ul { margin: 0; padding-left: 1.1em; display: grid; gap: 4px; }
+.legal li::marker { color: var(--volt); }
+.legal-box { padding: 22px 24px; background-color: var(--plate2); border-color: var(--voltdim); display: grid; gap: 10px; }
+.legal-box h3 { font-size: 1.3rem; }
 @media (max-width: 860px) {
   .hero .wrap { grid-template-columns: minmax(0, 1fr); padding-top: 38px; padding-bottom: 38px; gap: 18px; }
   .hero img.fig { width: 170px; justify-self: center; }
@@ -87,5 +96,6 @@ footer img { width: 34px; }
   .steps { grid-auto-flow: row; }
   nav { gap: 14px; font-size: .9rem; }
   .bar img { width: 138px; }
+  .legal { padding: 22px 18px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .game { transition: none; } .game:hover { transform: none; } }
